@@ -18,10 +18,10 @@ To develop a Python-based courier charge calculator that calculates delivery cha
 2. Delivery Date Estimator (Standard: 5 days, Express: 2 days).
 
 ## How to Run
-1. Open the project folder in VS Code.
-2. Open `main.py`.
-3. Click the Run Python File button.
-4. Follow the menu instructions.
+1. Download the repository.
+2. Open the project folder in VS Code.
+3. Open main.py
+4. Run the python file.
 
 ## Sample Input and Output
 
